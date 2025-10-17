@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UBUY Technologies | Login & Signup</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container d-flex align-items-center justify-content-center min-vh-100">
+        <div class="auth-card p-4 shadow-lg">
+            <h2 class="text-center mb-4 text-primary fw-bold">UBUY TECHNOLOGIES</h2>
+            <div class="tabs d-flex justify-content-center mb-3">
+                <button id="login-tab" class="active btn-tab">Login</button>
+                <button id="signup-tab" class="btn-tab">Sign Up</button>
+            </div>
+            <form id="login-form" class="form active">
+                <div class="mb-3">
+                    <label for="loginEmail" class="form-label">Email Address</label>
+                    <input type="email" id="loginEmail" class="form-control" placeholder="Enter email" required />
+                </div>
+                <div class="mb-3">
+                    <label for="loginPassword" class="form-label">Password</label>
+                    <div class="input-group">
+                        <input type="password" id="loginPassword" class="form-control" placeholder="Enter password"
+                            required />
+                        <button type="button" class="btn btn-outline-secondary" id="toggleLoginPassword"><i
+                                class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="text-end mb-3">
+                    <a href="#" class="small">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Login</button>
+                <div class="social mt-3 text-center">
+                    <p>Or login with</p>
+                    <div class="d-flex justify-content-center gap-2">
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-google"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-facebook-f"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-apple"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-paypal"></i></button>
+                    </div>
+                </div>
+            </form>
+            <form id="signup-form" class="form">
+                <div class="mb-3">
+                    <label for="signupEmail" class="form-label">Email Address</label>
+                    <input type="email" id="signupEmail" class="form-control" placeholder="Enter email" required />
+                </div>
+                <div class="mb-3">
+                    <label for="signupPassword" class="form-label">Password</label>
+                    <div class="input-group">
+                        <input type="password" id="signupPassword" class="form-control" placeholder="Create password"
+                            required />
+                        <button type="button" class="btn btn-outline-secondary" id="toggleSignupPassword"><i
+                                class="fa-regular fa-eye"></i></button>
+                    </div>
+                </div>
+                <div class="mb-3 d-flex gap-2">
+                    <input type="text" id="signupOtp" class="form-control" placeholder="Enter OTP" />
+                    <button type="button" class="btn btn-secondary" id="getOtp">Get OTP</button>
+                </div>
+                <div class="mb-3 text-center">
+                    <canvas id="captchaCanvas" width="200" height="50" class="border rounded"></canvas>
+                    <input type="text" id="captchaInput" class="form-control mt-2" placeholder="Enter Captcha"
+                        required />
+                    <button type="button" class="btn btn-outline-primary mt-2" id="refreshCaptcha">Refresh
+                        Captcha</button>
+                </div>
+                <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" id="mailList" />
+                    <label class="form-check-label" for="mailList">Join our mailing list</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Register</button>
+                <p class="text-center small mt-2">By registering, you agree to our <a href="#">Terms & Conditions</a>.
+                </p>
+                <div class="social mt-3 text-center">
+                    <p>Or sign up with</p>
+                    <div class="d-flex justify-content-center gap-2">
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-google"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-facebook-f"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-apple"></i></button>
+                        <button type="button" class="btn btn-outline-light rounded-circle"><i
+                                class="fab fa-paypal"></i></button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
